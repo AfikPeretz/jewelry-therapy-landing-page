@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette — gold / cream / pastel */
+  --color-cream: #faf6ef;
+  --color-cream-deep: #f3ece0;
+  --color-sand: #ece2d2;
+  --color-ink: #2e2a24;
+  --color-ink-soft: #5c5346;
+  --color-gold: #c2a15a;
+  --color-gold-soft: #d8c08a;
+  --color-bronze: #9a7b3f;
+  --color-dark: #1a1714;
+  --color-dark-soft: #2b2620;
+
+  /* Pastel accents (from the gemstones) — used sparingly */
+  --color-rose: #e7cfc9;
+  --color-sage: #bfc6ae;
+  --color-sky: #c9d6dc;
+
+  --font-display: var(--font-rubik), sans-serif;
+  --font-body: var(--font-rubik), sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--color-gold-soft);
+    color: var(--color-dark);
+  }
+
+  /* Anchor offset so sticky header doesn't cover section titles */
+  :where(section[id]) {
+    scroll-margin-top: 5.5rem;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  /* Soft paper-grain background used in light sections */
+  .bg-paper {
+    background-color: var(--color-cream);
+    background-image: radial-gradient(
+        circle at 18% 22%,
+        rgba(194, 161, 90, 0.06),
+        transparent 42%
+      ),
+      radial-gradient(
+        circle at 84% 8%,
+        rgba(191, 198, 174, 0.07),
+        transparent 40%
+      );
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
