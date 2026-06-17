@@ -10,6 +10,8 @@ const tiles = [
 ];
 
 export default function Gallery() {
+  const hasOddTileCount = tiles.length % 2 === 1;
+
   return (
     <section id="gallery" className="bg-cream-deep py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-5 lg:px-8">
@@ -26,13 +28,18 @@ export default function Gallery() {
         </div>
 
         <div className="mt-12 grid auto-rows-[200px] grid-cols-2 gap-4 md:grid-cols-3 md:auto-rows-[220px]">
-          {tiles.map((t) => (
-            <figure
-              key={t.src}
-              className={`group relative overflow-hidden rounded-2xl ring-1 ring-gold/15 ${
-                t.className ?? ""
-              }`}
-            >
+          {tiles.map((t, index) => {
+            const isLastOddMobileTile = hasOddTileCount && index === tiles.length - 1;
+
+            return (
+              <figure
+                key={t.src}
+                className={`group relative overflow-hidden rounded-2xl ring-1 ring-gold/15 ${
+                  isLastOddMobileTile
+                    ? "col-span-2 mx-auto w-[calc(50%-0.5rem)] md:col-span-1 md:mx-0 md:w-auto"
+                    : ""
+                } ${t.className ?? ""}`}
+              >
               <Image
                 src={t.src}
                 alt={t.alt}
@@ -44,8 +51,9 @@ export default function Gallery() {
               <figcaption className="absolute bottom-3 right-4 font-display text-lg text-cream drop-shadow">
                 {t.label}
               </figcaption>
-            </figure>
-          ))}
+              </figure>
+            );
+          })}
         </div>
       </div>
     </section>

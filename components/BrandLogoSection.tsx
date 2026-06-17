@@ -1,4 +1,3 @@
-import Image from "next/image";
 import GoldDivider from "./GoldDivider";
 
 export default function BrandLogoSection() {
@@ -10,16 +9,6 @@ export default function BrandLogoSection() {
           מחרוזת של רגשות
         </h2>
         <GoldDivider className="my-6" />
-        <div className="mx-auto mt-8 max-w-3xl overflow-hidden rounded-2xl bg-cream shadow-[0_24px_70px_-40px_rgba(46,42,36,0.45)] ring-1 ring-gold/15">
-          <Image
-            src="/images/logo-cream.png"
-            alt="לוגו P.R Jewelry Therapy"
-            width={600}
-            height={600}
-            sizes="(max-width: 768px) 92vw, 48rem"
-            className="mx-auto h-auto max-w-md w-full object-contain"
-          />
-        </div>
       </div>
     </section>
   );

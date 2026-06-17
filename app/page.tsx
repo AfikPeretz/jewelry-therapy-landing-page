@@ -5,7 +5,6 @@ import Story from "@/components/Story";
 import WhyCreation from "@/components/WhyCreation";
 import WorkshopIncludes from "@/components/WorkshopIncludes";
 import Gallery from "@/components/Gallery";
-import BrandLogoSection from "@/components/BrandLogoSection";
 import HowItWorks from "@/components/HowItWorks";
 import Details from "@/components/Details";
 import Invitation from "@/components/Invitation";
@@ -24,7 +23,6 @@ export default function Home() {
         <WhyCreation />
         <WorkshopIncludes />
         <Gallery />
-        <BrandLogoSection />
         <HowItWorks />
         <Details />
         <Invitation />
