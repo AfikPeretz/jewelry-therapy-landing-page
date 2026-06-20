@@ -6,9 +6,9 @@ export const site = {
   founders: "רותם ופז",
 
   phoneDisplay: "050-400-0405",
-  phoneSecondaryDisplay: "054-288-1208",
+  phoneSecondaryDisplay: "054-288-5350",
   phoneIntl: "972504000405",
-  phoneSecondaryIntl: "972542881208",
+  phoneSecondaryIntl: "972542885350",
   whatsappIntl: "972504000405",
   email: "P.R.JewelryTherapy@gmail.com",
   instagram: "https://instagram.com/pr_jewelry_therapy",
